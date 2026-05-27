@@ -1,5 +1,11 @@
 # @shadcn/ui
 
+## 4.8.3
+
+### Patch Changes
+
+- [#10495](https://github.com/shadcn-ui/ui/pull/10495) [`360e8a19c3ee13ac78b656027462007c8bdaa6d5`](https://github.com/shadcn-ui/ui/commit/360e8a19c3ee13ac78b656027462007c8bdaa6d5) Thanks [@artemxknpv](https://github.com/artemxknpv)! - Preserve quotes in className literals when applying RTL transforms.
+
 ## 4.8.2
 
 ### Patch Changes
